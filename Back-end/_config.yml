@@ -1,0 +1,11 @@
+title: Mi Sitio Jekyll
+description: Una breve descripción de mi sitio.
+baseurl: "/Javier6242.github.io"  # Cambia esto a la URL correcta si es necesario
+
+# Plugins que vayas a usar
+plugins:
+  - jekyll-github-metadata
+  - jekyll-seo-tag
+  # Agrega aquí otros plugins que necesites
+
+# Otras configuraciones que desees
